@@ -1,0 +1,15 @@
+# Full environment for training, inference and evaluation.
+# For evaluation only (no GPU needed): pip install -e .
+numpy
+pandas
+matplotlib
+opencv-python-headless
+inference-gpu
+supervision
+deep-sort-realtime
+tqdm
+moviepy<2.0
+ultralytics
+roboflow
+pytest
+ruff

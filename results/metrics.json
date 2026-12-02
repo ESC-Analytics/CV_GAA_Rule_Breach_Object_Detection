@@ -1,0 +1,38 @@
+{
+  "frames": 200,
+  "expected_objects_per_frame": 36,
+  "rmse_detection_only": 5.96,
+  "rmse_deepsort": 4.72,
+  "rmse_deepsort_excluding_warm_up": 3.07,
+  "deepsort_warm_up_frames": 2,
+  "breach_threshold": 7,
+  "min_breach_frames": 5,
+  "breach_windows_detection_only": [
+    [
+      26,
+      35
+    ],
+    [
+      57,
+      68
+    ],
+    [
+      89,
+      147
+    ],
+    [
+      158,
+      199
+    ]
+  ],
+  "breach_windows_deepsort": [
+    [
+      89,
+      144
+    ],
+    [
+      180,
+      199
+    ]
+  ]
+}
